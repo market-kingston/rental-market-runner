@@ -1,0 +1,1662 @@
+{
+ "source": "queens_als",
+ "date": "2026-12-05",
+ "count": 87,
+ "incomplete": false,
+ "shown_total": 87,
+ "listings": [
+  {
+   "key": "queens_als|4486",
+   "address": "190 Barrie",
+   "unit": "",
+   "beds": 4,
+   "baths": null,
+   "rent": 2982,
+   "basis": "as listed",
+   "available": "May 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4486",
+   "type": "House",
+   "lease_type": "12 Month Lease",
+   "rooms": 4,
+   "landlord": "Queen's Community Housing",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3874_23200_620.JPG"
+   ]
+  },
+  {
+   "key": "queens_als|2333",
+   "address": "1 - 193 University Ave",
+   "unit": "",
+   "beds": 2,
+   "baths": null,
+   "rent": 1673,
+   "basis": "as listed",
+   "available": "May 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/2333",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 2,
+   "landlord": "Queen's Community Housing",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/1000/1233_11479_620.JPG"
+   ]
+  },
+  {
+   "key": "queens_als|1169",
+   "address": "3 - 191 University Ave",
+   "unit": "",
+   "beds": 2,
+   "baths": null,
+   "rent": 1673,
+   "basis": "as listed",
+   "available": "July 5, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/1169",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 2,
+   "landlord": "Queen's Community Housing",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/1000/1317_5998_620.JPG"
+   ]
+  },
+  {
+   "key": "queens_als|2310",
+   "address": "2 - 318 Earl Street",
+   "unit": "",
+   "beds": 2,
+   "baths": null,
+   "rent": 1736,
+   "basis": "as listed",
+   "available": "August 16, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/2310",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 2,
+   "landlord": "Queen's Community Housing",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/1000/1279_11634_620.JPG"
+   ]
+  },
+  {
+   "key": "queens_als|2634",
+   "address": "Wheelchair accessible - 15 MacPherson Avenue",
+   "unit": "",
+   "beds": 2,
+   "baths": null,
+   "rent": 1255,
+   "basis": "as listed",
+   "available": "December 1, 2026",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/2634",
+   "type": "Apartment",
+   "lease_type": "Other (e.g. monthly, short-term)",
+   "rooms": 2,
+   "landlord": "Queen's Community Housing",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/1000/614_12950_620.jpeg"
+   ]
+  },
+  {
+   "key": "queens_als|2358",
+   "address": "1 - 320 Earl Street",
+   "unit": "",
+   "beds": 2,
+   "baths": null,
+   "rent": 1673,
+   "basis": "as listed",
+   "available": "May 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/2358",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 2,
+   "landlord": "Queen's Community Housing",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/1000/733_11868_620.JPG"
+   ]
+  },
+  {
+   "key": "queens_als|1168",
+   "address": "1 - 7 Aberdeen St",
+   "unit": "",
+   "beds": 2,
+   "baths": null,
+   "rent": 1695,
+   "basis": "as listed",
+   "available": "May 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/1168",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 2,
+   "landlord": "Queen's Community Housing",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/1000/510_5999_620.JPG"
+   ]
+  },
+  {
+   "key": "queens_als|4399",
+   "address": "2 - 191 University Ave",
+   "unit": "",
+   "beds": 2,
+   "baths": null,
+   "rent": 1673,
+   "basis": "as listed",
+   "available": "July 5, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4399",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 2,
+   "landlord": "Queen's Community Housing",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/0/406_22703_620.JPG"
+   ]
+  },
+  {
+   "key": "queens_als|4243",
+   "address": "An Clachan",
+   "unit": "",
+   "beds": 1,
+   "baths": null,
+   "rent": 627,
+   "basis": "as listed",
+   "available": "October 5, 2026",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4243",
+   "type": "Room",
+   "lease_type": "12 Month Lease",
+   "rooms": 1,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/0/82_21860_620.JPG"
+   ]
+  },
+  {
+   "key": "queens_als|4234",
+   "address": "184 University Ave.",
+   "unit": "",
+   "beds": 1,
+   "baths": null,
+   "rent": 804,
+   "basis": "as listed",
+   "available": "January 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4234",
+   "type": "Room",
+   "lease_type": "Other (e.g. monthly, short-term)",
+   "rooms": 1,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3761_21788_620.JPG"
+   ]
+  },
+  {
+   "key": "queens_als|2495",
+   "address": "75 Cartwright st",
+   "unit": "",
+   "beds": 4,
+   "baths": null,
+   "rent": 750,
+   "basis": "as listed",
+   "available": "December 1, 2026",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/2495",
+   "type": "Room",
+   "lease_type": "12 Month Lease",
+   "rooms": 4,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/3000/2939_12332_620.JPG"
+   ]
+  },
+  {
+   "key": "queens_als|888",
+   "address": "1 - 17 jenkins street",
+   "unit": "",
+   "beds": 4,
+   "baths": null,
+   "rent": 3500,
+   "basis": "as listed",
+   "available": "May 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/888",
+   "type": "House",
+   "lease_type": "8 Month Lease",
+   "rooms": 4,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/1000/937_4721_620.jpeg"
+   ]
+  },
+  {
+   "key": "queens_als|4304",
+   "address": "25 Helen St",
+   "unit": "",
+   "beds": 5,
+   "baths": null,
+   "rent": 950,
+   "basis": "as listed",
+   "available": "December 1, 2026",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4304",
+   "type": "House",
+   "lease_type": "Sublet",
+   "rooms": 5,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3796_22278_620.jpeg"
+   ]
+  },
+  {
+   "key": "queens_als|1635",
+   "address": "2 - 3 Sydenham",
+   "unit": "",
+   "beds": 1,
+   "baths": null,
+   "rent": 1798,
+   "basis": "as listed",
+   "available": "January 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/1635",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 1,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/1000/1487_8613_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|4515",
+   "address": "35 Nelson St",
+   "unit": "",
+   "beds": 6,
+   "baths": null,
+   "rent": 4800,
+   "basis": "as listed",
+   "available": "May 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4515",
+   "type": "House",
+   "lease_type": "12 Month Lease",
+   "rooms": 6,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3889_23344_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|4223",
+   "address": "1066 King Street West",
+   "unit": "",
+   "beds": 2,
+   "baths": null,
+   "rent": 1950,
+   "basis": "as listed",
+   "available": "December 7, 2026",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4223",
+   "type": "Apartment",
+   "lease_type": "Sublet",
+   "rooms": 2,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3754_21706_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|4514",
+   "address": "B - 583 Johnson",
+   "unit": "",
+   "beds": 1,
+   "baths": null,
+   "rent": 1100,
+   "basis": "as listed",
+   "available": "May 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4514",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 1,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/1000/774_10815_620.JPG"
+   ]
+  },
+  {
+   "key": "queens_als|100",
+   "address": "1 - 591 Victoria",
+   "unit": "",
+   "beds": 3,
+   "baths": null,
+   "rent": 2400,
+   "basis": "as listed",
+   "available": "May 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/100",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 3,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/2000/1659_326_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|4483",
+   "address": "1 - 264 COLBORNE STREET",
+   "unit": "",
+   "beds": 2,
+   "baths": null,
+   "rent": 1250,
+   "basis": "as listed",
+   "available": "May 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4483",
+   "type": "House",
+   "lease_type": "12 Month Lease",
+   "rooms": 2,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/1000/930_6441_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|4512",
+   "address": "3 - 102 Queen Street",
+   "unit": "",
+   "beds": 2,
+   "baths": null,
+   "rent": 1600,
+   "basis": "as listed",
+   "available": "January 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4512",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 2,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3768_21820_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|4511",
+   "address": "4 - 509 Victoria St.",
+   "unit": "",
+   "beds": 2,
+   "baths": null,
+   "rent": 1495,
+   "basis": "as listed",
+   "available": "January 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4511",
+   "type": "Apartment",
+   "lease_type": "Sublet",
+   "rooms": 2,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3891_23348_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|4345",
+   "address": "Unit 6 - 332 University Ave",
+   "unit": "",
+   "beds": 3,
+   "baths": null,
+   "rent": 3150,
+   "basis": "as listed",
+   "available": "May 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4345",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 3,
+   "landlord": "Panadew Property Mgmt.",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/1000/787_11898_620.JPG"
+   ]
+  },
+  {
+   "key": "queens_als|4509",
+   "address": "554 Johnson Street",
+   "unit": "",
+   "beds": 3,
+   "baths": null,
+   "rent": 900,
+   "basis": "as listed",
+   "available": "January 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4509",
+   "type": "Room",
+   "lease_type": "Sublet",
+   "rooms": 3,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3882_23324_620.jpeg"
+   ]
+  },
+  {
+   "key": "queens_als|4505",
+   "address": "715 Brock Street",
+   "unit": "",
+   "beds": 1,
+   "baths": null,
+   "rent": 650,
+   "basis": "as listed",
+   "available": "December 31, 2026",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4505",
+   "type": "House",
+   "lease_type": "Sublet",
+   "rooms": 1,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3884_23285_620.jpeg"
+   ]
+  },
+  {
+   "key": "queens_als|4508",
+   "address": "Unit B - 493 Johnson St",
+   "unit": "",
+   "beds": 3,
+   "baths": null,
+   "rent": 3000,
+   "basis": "as listed",
+   "available": "May 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4508",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 3,
+   "landlord": "Panadew Property Mgmt.",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/2000/1587_9679_620.JPG"
+   ]
+  },
+  {
+   "key": "queens_als|4500",
+   "address": "177 - Alfred St",
+   "unit": "",
+   "beds": 7,
+   "baths": null,
+   "rent": 900,
+   "basis": "as listed",
+   "available": "January 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4500",
+   "type": "House",
+   "lease_type": "Sublet",
+   "rooms": 7,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3880_23256_620.png"
+   ]
+  },
+  {
+   "key": "queens_als|4375",
+   "address": "575 Princess Street",
+   "unit": "",
+   "beds": 2,
+   "baths": null,
+   "rent": 1399,
+   "basis": "as listed",
+   "available": "January 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4375",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 2,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/2000/2431_13563_620.png"
+   ]
+  },
+  {
+   "key": "queens_als|1441",
+   "address": "575 Princess Street",
+   "unit": "",
+   "beds": 2,
+   "baths": null,
+   "rent": 1399,
+   "basis": "as listed",
+   "available": "September 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/1441",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 2,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/2000/2431_13563_620.png"
+   ]
+  },
+  {
+   "key": "queens_als|4187",
+   "address": "505 Albert St",
+   "unit": "",
+   "beds": 3,
+   "baths": null,
+   "rent": 1115,
+   "basis": "as listed",
+   "available": "May 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4187",
+   "type": "House",
+   "lease_type": "12 Month Lease",
+   "rooms": 3,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3739_21551_620.png"
+   ]
+  },
+  {
+   "key": "queens_als|4499",
+   "address": "833 - 652 Princess Street",
+   "unit": "",
+   "beds": 3,
+   "baths": null,
+   "rent": 3300,
+   "basis": "as listed",
+   "available": "September 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4499",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 3,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/2000/1822_23263_620.jpeg"
+   ]
+  },
+  {
+   "key": "queens_als|4054",
+   "address": "175 Pine Street",
+   "unit": "",
+   "beds": 4,
+   "baths": null,
+   "rent": 5000,
+   "basis": "as listed",
+   "available": "January 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4054",
+   "type": "House",
+   "lease_type": "Other (e.g. monthly, short-term)",
+   "rooms": 4,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3673_20374_620.jpeg"
+   ]
+  },
+  {
+   "key": "queens_als|4498",
+   "address": "2 - 365 King Street East",
+   "unit": "",
+   "beds": 1,
+   "baths": null,
+   "rent": 1695,
+   "basis": "as listed",
+   "available": "February 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4498",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 1,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3879_23237_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|4497",
+   "address": "95 Collingwood Street",
+   "unit": "",
+   "beds": 6,
+   "baths": null,
+   "rent": 6690,
+   "basis": "as listed",
+   "available": "May 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4497",
+   "type": "House",
+   "lease_type": "12 Month Lease",
+   "rooms": 6,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3878_23227_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|1101",
+   "address": "4 Traymoor Ave.",
+   "unit": "",
+   "beds": 6,
+   "baths": null,
+   "rent": 6600,
+   "basis": "as listed",
+   "available": "May 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/1101",
+   "type": "House",
+   "lease_type": "12 Month Lease",
+   "rooms": 6,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/2000/2245_5595_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|4496",
+   "address": "412  Earl",
+   "unit": "",
+   "beds": 1,
+   "baths": null,
+   "rent": 825,
+   "basis": "as listed",
+   "available": "January 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4496",
+   "type": "Room",
+   "lease_type": "Other (e.g. monthly, short-term)",
+   "rooms": 1,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3597_19467_620.png"
+   ]
+  },
+  {
+   "key": "queens_als|4492",
+   "address": "Unit 1 - 329 Johnson St.",
+   "unit": "",
+   "beds": 1,
+   "baths": null,
+   "rent": 900,
+   "basis": "as listed",
+   "available": "January 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4492",
+   "type": "Apartment",
+   "lease_type": "Sublet",
+   "rooms": 1,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3876_23208_620.jpeg"
+   ]
+  },
+  {
+   "key": "queens_als|4490",
+   "address": "21 Adley Place",
+   "unit": "",
+   "beds": 2,
+   "baths": null,
+   "rent": 1400,
+   "basis": "as listed",
+   "available": "December 30, 2026",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4490",
+   "type": "House",
+   "lease_type": "Other (e.g. monthly, short-term)",
+   "rooms": 2,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3871_23205_620.png"
+   ]
+  },
+  {
+   "key": "queens_als|4484",
+   "address": "71 Mack St.",
+   "unit": "",
+   "beds": 1,
+   "baths": null,
+   "rent": 800,
+   "basis": "as listed",
+   "available": "January 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4484",
+   "type": "Room",
+   "lease_type": "Sublet",
+   "rooms": 1,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3873_23190_620.jpeg"
+   ]
+  },
+  {
+   "key": "queens_als|4279",
+   "address": "2 - 723 Alfred St",
+   "unit": "",
+   "beds": 1,
+   "baths": null,
+   "rent": 1950,
+   "basis": "as listed",
+   "available": "January 3, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4279",
+   "type": "Apartment",
+   "lease_type": "Other (e.g. monthly, short-term)",
+   "rooms": 1,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3782_22037_620.jpeg"
+   ]
+  },
+  {
+   "key": "queens_als|4481",
+   "address": "11 - 44 Linton Street",
+   "unit": "",
+   "beds": 3,
+   "baths": null,
+   "rent": 2325,
+   "basis": "as listed",
+   "available": "June 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4481",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 3,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3691_23159_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|4480",
+   "address": "8 - 44 Linton Street",
+   "unit": "",
+   "beds": 2,
+   "baths": null,
+   "rent": 1950,
+   "basis": "as listed",
+   "available": "November 26, 2026",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4480",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 2,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/2000/2351_23147_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|4479",
+   "address": "1A - 44 Linton Street",
+   "unit": "",
+   "beds": 3,
+   "baths": null,
+   "rent": 850,
+   "basis": "as listed",
+   "available": "January 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4479",
+   "type": "Room",
+   "lease_type": "12 Month Lease",
+   "rooms": 3,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/3000/3175_14815_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|4482",
+   "address": "165 Clergy St. East",
+   "unit": "",
+   "beds": 1,
+   "baths": null,
+   "rent": 850,
+   "basis": "as listed",
+   "available": "January 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4482",
+   "type": "Room",
+   "lease_type": "Sublet",
+   "rooms": 1,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3866_23179_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|4477",
+   "address": "2 - 301 Alfred",
+   "unit": "",
+   "beds": 3,
+   "baths": null,
+   "rent": 2700,
+   "basis": "as listed",
+   "available": "May 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4477",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 3,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/1000/1350_23133_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|4475",
+   "address": "428 Bagot Street",
+   "unit": "",
+   "beds": 5,
+   "baths": null,
+   "rent": 3400,
+   "basis": "as listed",
+   "available": "May 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4475",
+   "type": "House",
+   "lease_type": "12 Month Lease",
+   "rooms": 5,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3861_23112_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|4473",
+   "address": "Unit 3 - 332 University Ave",
+   "unit": "",
+   "beds": 3,
+   "baths": null,
+   "rent": 3000,
+   "basis": "as listed",
+   "available": "May 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4473",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 3,
+   "landlord": "Panadew Property Mgmt.",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/2000/1634_197_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|4464",
+   "address": "1 - 180 Bagot St",
+   "unit": "",
+   "beds": 1,
+   "baths": null,
+   "rent": 1000,
+   "basis": "as listed",
+   "available": "January 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4464",
+   "type": "Room",
+   "lease_type": "Sublet",
+   "rooms": 1,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3857_23057_620.jpeg"
+   ]
+  },
+  {
+   "key": "queens_als|4471",
+   "address": "2 - 480 Albert St",
+   "unit": "",
+   "beds": 3,
+   "baths": null,
+   "rent": 2685,
+   "basis": "as listed",
+   "available": "May 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4471",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 3,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/1000/1327_1187_620.jpeg"
+   ]
+  },
+  {
+   "key": "queens_als|4470",
+   "address": "1 - 480 Albert St",
+   "unit": "",
+   "beds": 6,
+   "baths": null,
+   "rent": 6570,
+   "basis": "as listed",
+   "available": "May 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4470",
+   "type": "House",
+   "lease_type": "12 Month Lease",
+   "rooms": 6,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/1000/753_16375_620.jpeg"
+   ]
+  },
+  {
+   "key": "queens_als|4472",
+   "address": "222 Earl street",
+   "unit": "",
+   "beds": 4,
+   "baths": null,
+   "rent": 4780,
+   "basis": "as listed",
+   "available": "May 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4472",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 4,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3803_22258_620.jpeg"
+   ]
+  },
+  {
+   "key": "queens_als|4463",
+   "address": "74 Kensington Ave",
+   "unit": "",
+   "beds": 2,
+   "baths": null,
+   "rent": 2400,
+   "basis": "as listed",
+   "available": "May 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4463",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 2,
+   "landlord": "Panadew Property Mgmt.",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/3000/3265_15951_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|4462",
+   "address": "In-Law - 3320 Princess Road",
+   "unit": "",
+   "beds": 1,
+   "baths": null,
+   "rent": 1250,
+   "basis": "as listed",
+   "available": "December 12, 2026",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4462",
+   "type": "Apartment",
+   "lease_type": "Other (e.g. monthly, short-term)",
+   "rooms": 1,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3858_23073_620.jpeg"
+   ]
+  },
+  {
+   "key": "queens_als|4461",
+   "address": "454 Frontenac St",
+   "unit": "",
+   "beds": 3,
+   "baths": null,
+   "rent": 699,
+   "basis": "as listed",
+   "available": "January 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4461",
+   "type": "House",
+   "lease_type": "Sublet",
+   "rooms": 3,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3860_23101_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|4458",
+   "address": "20 Foster St",
+   "unit": "",
+   "beds": 4,
+   "baths": null,
+   "rent": 850,
+   "basis": "as listed",
+   "available": "December 20, 2026",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4458",
+   "type": "Room",
+   "lease_type": "12 Month Lease",
+   "rooms": 4,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3856_23071_620.JPEG"
+   ]
+  },
+  {
+   "key": "queens_als|4429",
+   "address": "2 - 347 Albert",
+   "unit": "",
+   "beds": 6,
+   "baths": null,
+   "rent": 1171,
+   "basis": "as listed",
+   "available": "May 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4429",
+   "type": "House",
+   "lease_type": "12 Month Lease",
+   "rooms": 6,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/1000/1128_15672_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|4267",
+   "address": "283 Queen Street",
+   "unit": "",
+   "beds": 4,
+   "baths": null,
+   "rent": 1399,
+   "basis": "as listed",
+   "available": "September 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4267",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 4,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3783_21965_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|4148",
+   "address": "Albert and Union",
+   "unit": "",
+   "beds": 0,
+   "baths": null,
+   "rent": 1175,
+   "basis": "as listed",
+   "available": "December 1, 2026",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4148",
+   "type": "Apartment",
+   "lease_type": "8 Month Lease",
+   "rooms": 0,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/2000/2486_23022_620.JPG"
+   ]
+  },
+  {
+   "key": "queens_als|4454",
+   "address": "89 Gore Street",
+   "unit": "",
+   "beds": 1,
+   "baths": null,
+   "rent": 900,
+   "basis": "as listed",
+   "available": "January 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4454",
+   "type": "Room",
+   "lease_type": "Sublet",
+   "rooms": 1,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3853_23014_620.JPG"
+   ]
+  },
+  {
+   "key": "queens_als|294",
+   "address": "8 - 8-274 Bagot St",
+   "unit": "",
+   "beds": 3,
+   "baths": null,
+   "rent": 2925,
+   "basis": "as listed",
+   "available": "May 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/294",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 3,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/2000/1763_1253_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|183",
+   "address": "3 - 307 Alfred",
+   "unit": "",
+   "beds": 3,
+   "baths": null,
+   "rent": 2700,
+   "basis": "as listed",
+   "available": "May 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/183",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 3,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/1000/1273_10905_620.jpeg"
+   ]
+  },
+  {
+   "key": "queens_als|4444",
+   "address": "163 Nelson St",
+   "unit": "",
+   "beds": 1,
+   "baths": null,
+   "rent": 750,
+   "basis": "as listed",
+   "available": "January 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4444",
+   "type": "Room",
+   "lease_type": "Sublet",
+   "rooms": 1,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3846_22948_620.jpeg"
+   ]
+  },
+  {
+   "key": "queens_als|4269",
+   "address": "Unit 1 - 334 University Ave,",
+   "unit": "",
+   "beds": 3,
+   "baths": null,
+   "rent": 2400,
+   "basis": "as listed",
+   "available": "May 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4269",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 3,
+   "landlord": "Panadew Property Mgmt.",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3532_18830_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|3954",
+   "address": "Unit 2 - 79 Queen Street",
+   "unit": "",
+   "beds": 2,
+   "baths": null,
+   "rent": 1795,
+   "basis": "as listed",
+   "available": "January 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/3954",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 2,
+   "landlord": "Panadew Property Mgmt.",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3626_19787_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|4135",
+   "address": "Unit 2 - 333 Barrie Street",
+   "unit": "",
+   "beds": 0,
+   "baths": null,
+   "rent": 1575,
+   "basis": "as listed",
+   "available": "October 1, 2026",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4135",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 0,
+   "landlord": "Panadew Property Mgmt.",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/1000/1005_21100_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|4228",
+   "address": "6 - 250 Frontenac Street",
+   "unit": "",
+   "beds": 2,
+   "baths": null,
+   "rent": 1550,
+   "basis": "as listed",
+   "available": "September 14, 2026",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4228",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 2,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3758_21747_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|4227",
+   "address": "5 - 250 Frontenac Street",
+   "unit": "",
+   "beds": 1,
+   "baths": null,
+   "rent": 1500,
+   "basis": "as listed",
+   "available": "September 14, 2026",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4227",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 1,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3757_21730_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|1761",
+   "address": "308 College Street",
+   "unit": "",
+   "beds": 2,
+   "baths": null,
+   "rent": 2250,
+   "basis": "as listed",
+   "available": "December 1, 2026",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/1761",
+   "type": "House",
+   "lease_type": "Other (e.g. monthly, short-term)",
+   "rooms": 2,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/3000/2590_9278_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|4443",
+   "address": "501 Johnson Crescent",
+   "unit": "",
+   "beds": 1,
+   "baths": null,
+   "rent": 1095,
+   "basis": "as listed",
+   "available": "January 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4443",
+   "type": "Room",
+   "lease_type": "8 Month Lease",
+   "rooms": 1,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3845_22927_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|232",
+   "address": "2 - 20 Nelson Street",
+   "unit": "",
+   "beds": 4,
+   "baths": null,
+   "rent": 4800,
+   "basis": "as listed",
+   "available": "May 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/232",
+   "type": "House",
+   "lease_type": "12 Month Lease",
+   "rooms": 4,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/1000/719_972_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|4435",
+   "address": "274 Bagot St",
+   "unit": "",
+   "beds": 5,
+   "baths": null,
+   "rent": 4250,
+   "basis": "as listed",
+   "available": "May 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4435",
+   "type": "House",
+   "lease_type": "12 Month Lease",
+   "rooms": 5,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3841_22911_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|4430",
+   "address": "2 - 2-274 Bagot St",
+   "unit": "",
+   "beds": 5,
+   "baths": null,
+   "rent": 4000,
+   "basis": "as listed",
+   "available": "May 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4430",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 5,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/2000/1771_1324_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|3949",
+   "address": "41 Mack",
+   "unit": "",
+   "beds": 6,
+   "baths": null,
+   "rent": 500,
+   "basis": "as listed",
+   "available": "January 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/3949",
+   "type": "House",
+   "lease_type": "Other (e.g. monthly, short-term)",
+   "rooms": 6,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3620_19688_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|4423",
+   "address": "Unit 2 - 334 University Ave,",
+   "unit": "",
+   "beds": 3,
+   "baths": null,
+   "rent": 3150,
+   "basis": "as listed",
+   "available": "May 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4423",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 3,
+   "landlord": "Panadew Property Mgmt.",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/1000/649_22894_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|4422",
+   "address": "3 - 3-274 Bagot",
+   "unit": "",
+   "beds": 5,
+   "baths": null,
+   "rent": 4250,
+   "basis": "as listed",
+   "available": "May 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4422",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 5,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/2000/1750_1069_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|2955",
+   "address": "6 - 37 Montreal Street",
+   "unit": "",
+   "beds": 2,
+   "baths": null,
+   "rent": 1995,
+   "basis": "as listed",
+   "available": "December 1, 2026",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/2955",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 2,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/1000/1468_19479_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|4417",
+   "address": "A - 244 Victoria St.",
+   "unit": "",
+   "beds": 1,
+   "baths": null,
+   "rent": 800,
+   "basis": "as listed",
+   "available": "January 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4417",
+   "type": "Room",
+   "lease_type": "Sublet",
+   "rooms": 1,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3838_22785_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|4416",
+   "address": "Unit 1 - 332 University Ave",
+   "unit": "",
+   "beds": 3,
+   "baths": null,
+   "rent": 2850,
+   "basis": "as listed",
+   "available": "May 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4416",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 3,
+   "landlord": "Panadew Property Mgmt.",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/1000/754_9721_620.JPG"
+   ]
+  },
+  {
+   "key": "queens_als|4398",
+   "address": "163 Nelson St.",
+   "unit": "",
+   "beds": 1,
+   "baths": null,
+   "rent": 800,
+   "basis": "as listed",
+   "available": "January 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4398",
+   "type": "Room",
+   "lease_type": "Sublet",
+   "rooms": 1,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3830_22692_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|243",
+   "address": "4 - 3 Sydenham",
+   "unit": "",
+   "beds": 2,
+   "baths": null,
+   "rent": 1845,
+   "basis": "as listed",
+   "available": "December 1, 2026",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/243",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 2,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/1000/1393_1036_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|4409",
+   "address": "179 Alfred St",
+   "unit": "",
+   "beds": 1,
+   "baths": null,
+   "rent": 886,
+   "basis": "as listed",
+   "available": "January 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4409",
+   "type": "Room",
+   "lease_type": "Sublet",
+   "rooms": 1,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3836_22729_620.jpeg"
+   ]
+  },
+  {
+   "key": "queens_als|3627",
+   "address": "152 Pine Street",
+   "unit": "",
+   "beds": 6,
+   "baths": null,
+   "rent": 700,
+   "basis": "as listed",
+   "available": "May 1, 2026",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/3627",
+   "type": "House",
+   "lease_type": "Other (e.g. monthly, short-term)",
+   "rooms": 6,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/3000/3448_21818_620.png"
+   ]
+  },
+  {
+   "key": "queens_als|4392",
+   "address": "152 Division Street",
+   "unit": "",
+   "beds": 8,
+   "baths": null,
+   "rent": 7280,
+   "basis": "as listed",
+   "available": "May 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4392",
+   "type": "House",
+   "lease_type": "12 Month Lease",
+   "rooms": 8,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3829_22637_620.JPG"
+   ]
+  },
+  {
+   "key": "queens_als|4242",
+   "address": "6 Alamein Dr",
+   "unit": "",
+   "beds": 1,
+   "baths": null,
+   "rent": 765,
+   "basis": "as listed",
+   "available": "January 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4242",
+   "type": "House",
+   "lease_type": "Sublet",
+   "rooms": 1,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3769_21836_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|3601",
+   "address": "135 Nelson St",
+   "unit": "",
+   "beds": 2,
+   "baths": null,
+   "rent": 900,
+   "basis": "as listed",
+   "available": "August 15, 2026",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/3601",
+   "type": "House",
+   "lease_type": "Other (e.g. monthly, short-term)",
+   "rooms": 2,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/3000/3433_17966_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|4390",
+   "address": "11 - 8 Vine St.",
+   "unit": "",
+   "beds": 2,
+   "baths": null,
+   "rent": 2020,
+   "basis": "as listed",
+   "available": "January 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4390",
+   "type": "Apartment",
+   "lease_type": "12 Month Lease",
+   "rooms": 2,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/4000/3827_22628_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|3519",
+   "address": "44 Clergy St. E.",
+   "unit": "",
+   "beds": 3,
+   "baths": null,
+   "rent": 1100,
+   "basis": "as listed",
+   "available": "January 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/3519",
+   "type": "Room",
+   "lease_type": "Other (e.g. monthly, short-term)",
+   "rooms": 3,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/3000/3347_16878_620.jpg"
+   ]
+  },
+  {
+   "key": "queens_als|4387",
+   "address": "50 Edgehill St",
+   "unit": "",
+   "beds": 7,
+   "baths": null,
+   "rent": 8410,
+   "basis": "as listed",
+   "available": "May 1, 2027",
+   "status": "listed",
+   "url": "https://listingservice.housing.queensu.ca/index.php/public/detail/4387",
+   "type": "House",
+   "lease_type": "12 Month Lease",
+   "rooms": 7,
+   "landlord": "private",
+   "photos": [
+    "https://listingservice.housing.queensu.ca/index.php/storage/file_uploads/property/3000/2659_9952_620.jpeg"
+   ]
+  }
+ ]
+}
