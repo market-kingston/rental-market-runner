@@ -1,0 +1,896 @@
+{
+ "date": "2026-12-16",
+ "sources": {
+  "amberpeak": {
+   "source": "amberpeak",
+   "pages": [
+    {
+     "url": "https://marketplace-server.fly.dev/api/units?take=500&skip=0",
+     "ok": true,
+     "status": 200,
+     "file": "marketplace-server-fly-dev-api-units-take-500-skip-0.json",
+     "bytes": 168054,
+     "sha256": "a4238a0b2ba7de94ae4ef07e4ea40278f664ff9ed8ac2bbc81a3ca5d6154e093"
+    }
+   ],
+   "ok": 1,
+   "failed": 0
+  },
+  "axon": {
+   "source": "axon",
+   "pages": [
+    {
+     "url": "https://www.axonproperties.ca/residential-rentals/cities/kingston",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://www.axonproperties.ca/residential-rentals/cities/kingston",
+     "file": "www-axonproperties-ca-residential-rentals-cities-kingston.html",
+     "bytes": 367348,
+     "sha256": "8fcc474d013eaf3bb15a6057cf885d6734661b22b36051ccd5a48f2e8430b0f6"
+    }
+   ],
+   "ok": 1,
+   "failed": 0
+  },
+  "queens_als": {
+   "source": "queens_als",
+   "pages": [
+    {
+     "url": "https://listingservice.housing.queensu.ca/index.php/public/getByFilter?property_type_id=&lease_type_id=&num_items=10&show_test=0&page=1",
+     "ok": true,
+     "status": 200,
+     "file": "listingservice-housing-queensu-ca-index-php-public-getByFilter-property-type-id-lease-type-id-num-items-10-show-test-0-page-1.json",
+     "bytes": 10936,
+     "sha256": "8ec273cc2ee049ab267ffdf0cf369139762a4232a0b6d75b222b46d719b40128"
+    },
+    {
+     "url": "https://listingservice.housing.queensu.ca/index.php/public/getByFilter?property_type_id=&lease_type_id=&num_items=10&show_test=0&page=2",
+     "ok": true,
+     "status": 200,
+     "file": "listingservice-housing-queensu-ca-index-php-public-getByFilter-property-type-id-lease-type-id-num-items-10-show-test-0-page-2.json",
+     "bytes": 10353,
+     "sha256": "0d491895cc0ee362349db83669adde709e368a3934d92a93d6a2808d2e7b0121"
+    },
+    {
+     "url": "https://listingservice.housing.queensu.ca/index.php/public/getByFilter?property_type_id=&lease_type_id=&num_items=10&show_test=0&page=3",
+     "ok": true,
+     "status": 200,
+     "file": "listingservice-housing-queensu-ca-index-php-public-getByFilter-property-type-id-lease-type-id-num-items-10-show-test-0-page-3.json",
+     "bytes": 10446,
+     "sha256": "abbdc666757a6d2a7d8d7c2bf38d132ba75c097548a20e72622b3bee5cbdbaf2"
+    },
+    {
+     "url": "https://listingservice.housing.queensu.ca/index.php/public/getByFilter?property_type_id=&lease_type_id=&num_items=10&show_test=0&page=4",
+     "ok": true,
+     "status": 200,
+     "file": "listingservice-housing-queensu-ca-index-php-public-getByFilter-property-type-id-lease-type-id-num-items-10-show-test-0-page-4.json",
+     "bytes": 10298,
+     "sha256": "f5b1ca946df0c1b0df08e6e3f6ce1963d2902ab065c1e4108f154573bec97ccf"
+    },
+    {
+     "url": "https://listingservice.housing.queensu.ca/index.php/public/getByFilter?property_type_id=&lease_type_id=&num_items=10&show_test=0&page=5",
+     "ok": true,
+     "status": 200,
+     "file": "listingservice-housing-queensu-ca-index-php-public-getByFilter-property-type-id-lease-type-id-num-items-10-show-test-0-page-5.json",
+     "bytes": 10281,
+     "sha256": "380f239c7e7280ce1125f19512878340d217528198a9303ff87570fda58112fa"
+    },
+    {
+     "url": "https://listingservice.housing.queensu.ca/index.php/public/getByFilter?property_type_id=&lease_type_id=&num_items=10&show_test=0&page=6",
+     "ok": true,
+     "status": 200,
+     "file": "listingservice-housing-queensu-ca-index-php-public-getByFilter-property-type-id-lease-type-id-num-items-10-show-test-0-page-6.json",
+     "bytes": 10353,
+     "sha256": "6d90e2eda78d22ce41ec183261f4cb11c8940000d03632ae557e0b372538ee18"
+    },
+    {
+     "url": "https://listingservice.housing.queensu.ca/index.php/public/getByFilter?property_type_id=&lease_type_id=&num_items=10&show_test=0&page=7",
+     "ok": true,
+     "status": 200,
+     "file": "listingservice-housing-queensu-ca-index-php-public-getByFilter-property-type-id-lease-type-id-num-items-10-show-test-0-page-7.json",
+     "bytes": 10319,
+     "sha256": "137e1bed785d8824138da30dd8ade66aa055858df7cf25feed86723178d2b5ba"
+    },
+    {
+     "url": "https://listingservice.housing.queensu.ca/index.php/public/getByFilter?property_type_id=&lease_type_id=&num_items=10&show_test=0&page=8",
+     "ok": true,
+     "status": 200,
+     "file": "listingservice-housing-queensu-ca-index-php-public-getByFilter-property-type-id-lease-type-id-num-items-10-show-test-0-page-8.json",
+     "bytes": 10256,
+     "sha256": "ac4e2647d615b7c8e3e9e64e3662bfe8c8e0bce88aea4c3b66247235bad72251"
+    },
+    {
+     "url": "https://listingservice.housing.queensu.ca/index.php/public/getByFilter?property_type_id=&lease_type_id=&num_items=10&show_test=0&page=9",
+     "ok": true,
+     "status": 200,
+     "file": "listingservice-housing-queensu-ca-index-php-public-getByFilter-property-type-id-lease-type-id-num-items-10-show-test-0-page-9.json",
+     "bytes": 10397,
+     "sha256": "e85201a96af05ec687c9b35ebd32a971dae4db3c5bf1f47b35ee788c90c66db8"
+    },
+    {
+     "url": "https://listingservice.housing.queensu.ca/index.php/public/getByFilter?property_type_id=&lease_type_id=&num_items=10&show_test=0&page=10",
+     "ok": true,
+     "status": 200,
+     "file": "listingservice-housing-queensu-ca-index-php-public-getByFilter-property-type-id-lease-type-id-num-items-10-show-test-0-page-10.json",
+     "bytes": 3321,
+     "sha256": "d7fcc3e72830c2253e9e1f60ce8e5971de817f03ee539712b30cb7d1510ae8aa"
+    },
+    {
+     "url": "https://listingservice.housing.queensu.ca/index.php/public/getByFilter?property_type_id=&lease_type_id=&num_items=10&show_test=0&page=11",
+     "ok": true,
+     "status": 200,
+     "file": "listingservice-housing-queensu-ca-index-php-public-getByFilter-property-type-id-lease-type-id-num-items-10-show-test-0-page-11.json",
+     "bytes": 1618,
+     "sha256": "efaa8cc2e39a85db3be43ba13e65344cec92facde40e7234eee7752b4796cd60"
+    }
+   ],
+   "ok": 11,
+   "failed": 0
+  },
+  "casa": {
+   "source": "casa",
+   "pages": [
+    {
+     "url": "https://livecasa.ca/",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://livecasa.ca/",
+     "file": "livecasa-ca.html",
+     "bytes": 23799,
+     "sha256": "2b474265f7f1325f5c809eceea5d4ab9c931ccd530cfe1a393bfb05ca7ddfdee"
+    }
+   ],
+   "ok": 1,
+   "failed": 0
+  },
+  "limestone": {
+   "source": "limestone",
+   "pages": [
+    {
+     "url": "https://limestonepropertymanagement.ca/student-rentals/",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://limestonepropertymanagement.ca/student-rentals/",
+     "file": "limestonepropertymanagement-ca-student-rentals.html",
+     "bytes": 179189,
+     "sha256": "60d36c7169fac379166cf2dcd8fdaaeae9c455fc0e8c2d06851b78b0faf75769"
+    },
+    {
+     "url": "https://limestonepropertymanagement.ca/kingston-ontario-listings/",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://limestonepropertymanagement.ca/kingston-ontario-listings/",
+     "file": "limestonepropertymanagement-ca-kingston-ontario-listings.html",
+     "bytes": 194981,
+     "sha256": "2753257566d963d16ba73185f81b28d375f437e8ef3dc468a7b0fb9e8101a19f"
+    },
+    {
+     "url": "https://limestonepropertymanagement.ca/kingston-ontario-listings/page/2/",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://limestonepropertymanagement.ca/kingston-ontario-listings/page/2/",
+     "file": "limestonepropertymanagement-ca-kingston-ontario-listings-page-2.html",
+     "bytes": 195140,
+     "sha256": "65f33299e57c38aa6bbba0d968d0fdd77fc61d2ef8f682057f8c19bbbf1fe095"
+    },
+    {
+     "url": "https://limestonepropertymanagement.ca/kingston-ontario-listings/page/4/",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://limestonepropertymanagement.ca/kingston-ontario-listings/page/4/",
+     "file": "limestonepropertymanagement-ca-kingston-ontario-listings-page-4.html",
+     "bytes": 164598,
+     "sha256": "b7ed34239dac2f30f2a925031640bd841e35883c6cdb71f7d9ed4f12612035df"
+    },
+    {
+     "url": "https://limestonepropertymanagement.ca/kingston-ontario-listings/page/1/",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://limestonepropertymanagement.ca/kingston-ontario-listings/",
+     "file": "limestonepropertymanagement-ca-kingston-ontario-listings-page-1.html",
+     "bytes": 194982,
+     "sha256": "6a47782e885d6e0af0e89c4f330ca55d69dfa4c99e22f02b2b9f3c239c4077b1"
+    },
+    {
+     "url": "https://limestonepropertymanagement.ca/kingston-ontario-listings/page/3/",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://limestonepropertymanagement.ca/kingston-ontario-listings/page/3/",
+     "file": "limestonepropertymanagement-ca-kingston-ontario-listings-page-3.html",
+     "bytes": 195318,
+     "sha256": "143db5067852228866a3e4cd9a93ee89f2658667c02311f63b60d30f318a3601"
+    }
+   ],
+   "ok": 6,
+   "failed": 0
+  },
+  "panadew": {
+   "source": "panadew",
+   "pages": [
+    {
+     "url": "https://panadew.managebuilding.com/Resident/public/rentals",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://panadew.managebuilding.com/Resident/PublicPages/Error.aspx?errType=InactiveAccount",
+     "file": "panadew-managebuilding-com-Resident-public-rentals.html",
+     "bytes": 90383,
+     "sha256": "b3c72f97cf5535e63b1c85c0bc992ac2a8fdd64dfa9ba66c8eb0dbc32935036c"
+    }
+   ],
+   "ok": 1,
+   "failed": 0
+  },
+  "geo_central": {
+   "source": "geo_central",
+   "pages": [
+    {
+     "url": "https://geokingston.ca/geo-central/",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://geokingston.ca/geo-central/",
+     "file": "geokingston-ca-geo-central.html",
+     "bytes": 311711,
+     "sha256": "403dce4b34a7536aa770ec9c4c7f0aef168318dbfa2f1e9c23a1fb0f2dde9785"
+    }
+   ],
+   "ok": 1,
+   "failed": 0
+  },
+  "unity_place": {
+   "source": "unity_place",
+   "pages": [
+    {
+     "url": "https://liveunity.ca/unity-place/",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://liveunity.ca/unity-place/",
+     "file": "liveunity-ca-unity-place.html",
+     "bytes": 349043,
+     "sha256": "ecdb8157fb8e430023ff0329456c516a9e4a623dc2dab43166ca6c59cd54b670"
+    }
+   ],
+   "ok": 1,
+   "failed": 0
+  },
+  "unity_point": {
+   "source": "unity_point",
+   "pages": [
+    {
+     "url": "https://liveunity.ca/unity-point/",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://liveunity.ca/unity-point/",
+     "file": "liveunity-ca-unity-point.html",
+     "bytes": 344550,
+     "sha256": "17beea7c5d8e1d1270d2c91f08521a99a72fd985d5a8910e707695944ba8e6ae"
+    }
+   ],
+   "ok": 1,
+   "failed": 0
+  },
+  "homestead": {
+   "source": "homestead",
+   "pages": [
+    {
+     "url": "https://www.homestead.ca/residential/346-brock-street-kingston",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://www.homestead.ca/residential/346-brock-street-kingston",
+     "file": "www-homestead-ca-residential-346-brock-street-kingston.html",
+     "bytes": 512024,
+     "sha256": "e85519bb06c05c86b47a2c3be66a2735a1584add5865f49f5f778366bd40bbb5"
+    },
+    {
+     "url": "https://www.homestead.ca/residential/322-brock-street-kingston",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://www.homestead.ca/residential/322-brock-street-kingston",
+     "file": "www-homestead-ca-residential-322-brock-street-kingston.html",
+     "bytes": 519433,
+     "sha256": "58e1d93b0a401fc10ae991a8043ac670449b9976ddaddeea6b625e0c51216e7e"
+    },
+    {
+     "url": "https://www.homestead.ca/residential/117-park-street-kingston",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://www.homestead.ca/residential/117-park-street-kingston",
+     "file": "www-homestead-ca-residential-117-park-street-kingston.html",
+     "bytes": 494263,
+     "sha256": "c0c167e81e5f5d35f07306372a1c9ac7de749a67ab6bd5772169c41f1f646d53"
+    },
+    {
+     "url": "https://www.homestead.ca/residential/32-ontario-street-kingston",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://www.homestead.ca/residential/32-ontario-street-kingston",
+     "file": "www-homestead-ca-residential-32-ontario-street-kingston.html",
+     "bytes": 503720,
+     "sha256": "1c66cd2e9609eee3b07f2f3bbb89f414f97fa690157e941ba45621491333a1fe"
+    },
+    {
+     "url": "https://www.homestead.ca/residential/64-ontario-street-kingston",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://www.homestead.ca/residential/64-ontario-street-kingston",
+     "file": "www-homestead-ca-residential-64-ontario-street-kingston.html",
+     "bytes": 507925,
+     "sha256": "6486f48a22849f91d07b13a3ab6590a64632d390e40d178d7deccd496907551f"
+    },
+    {
+     "url": "https://www.homestead.ca/residential/85-ontario-street-kingston",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://www.homestead.ca/residential/85-ontario-street-kingston",
+     "file": "www-homestead-ca-residential-85-ontario-street-kingston.html",
+     "bytes": 504906,
+     "sha256": "65bd7b14d0855b334442ddc0241dc1adde59387718f88106d48ee615f8fc1c43"
+    },
+    {
+     "url": "https://www.homestead.ca/residential/135-ontario-street-kingston",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://www.homestead.ca/residential/135-ontario-street-kingston",
+     "file": "www-homestead-ca-residential-135-ontario-street-kingston.html",
+     "bytes": 502255,
+     "sha256": "eb47453a90a2edf6afd9408dbabb24f1862dcb4ae23398e9b240f4af1021d21d"
+    },
+    {
+     "url": "https://www.homestead.ca/residential/33-ontario-street-kingston",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://www.homestead.ca/residential/33-ontario-street-kingston",
+     "file": "www-homestead-ca-residential-33-ontario-street-kingston.html",
+     "bytes": 546908,
+     "sha256": "2a1e026855e236ab2a55333d666efd2cf1cfb973673aca9f0c34137d4f90d5d1"
+    },
+    {
+     "url": "https://www.homestead.ca/residential/91-king-street-east-kingston",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://www.homestead.ca/residential/91-king-street-east-kingston",
+     "file": "www-homestead-ca-residential-91-king-street-east-kingston.html",
+     "bytes": 498971,
+     "sha256": "e9f87fa603093b0a3c6889f5b6121d7c86ac458a266743072eea1e646533725f"
+    },
+    {
+     "url": "https://www.homestead.ca/residential/27-elmwood-street-kingston",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://www.homestead.ca/residential/27-elmwood-street-kingston",
+     "file": "www-homestead-ca-residential-27-elmwood-street-kingston.html",
+     "bytes": 496199,
+     "sha256": "3101f50f45836dd35d55e9bcd6959f8f175615409b8e2a1ce3b6bb8a9d213f79"
+    },
+    {
+     "url": "https://www.homestead.ca/residential/310-bath-road-kingston",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://www.homestead.ca/residential/310-bath-road-kingston",
+     "file": "www-homestead-ca-residential-310-bath-road-kingston.html",
+     "bytes": 498338,
+     "sha256": "3fd96277da81a8174f99d126d98ba4845a29fdc337d9977367c7361fa374ec0d"
+    }
+   ],
+   "ok": 11,
+   "failed": 0
+  },
+  "frontenac_pm": {
+   "source": "frontenac_pm",
+   "pages": [
+    {
+     "url": "https://www.frontenacproperty.com/",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://www.frontenacproperty.com/",
+     "file": "www-frontenacproperty-com.html",
+     "bytes": 311042,
+     "sha256": "d40ec58e44f2805854385590db08077fc2c91e857dc48d64bc74fe1387224b4e"
+    },
+    {
+     "url": "https://www.frontenacproperty.com/family-rentals",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://www.frontenacproperty.com/family-rentals",
+     "file": "www-frontenacproperty-com-family-rentals.html",
+     "bytes": 407892,
+     "sha256": "af4804ab44ae7dd5629a51e601c508980689640da3f0f0ddd52ab4c1ceb3bf7c"
+    },
+    {
+     "url": "https://www.frontenacproperty.com/student-rentals",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://www.frontenacproperty.com/student-rentals",
+     "file": "www-frontenacproperty-com-student-rentals.html",
+     "bytes": 445559,
+     "sha256": "8a1644646f90d37f17034be2a79a53cb4309385ae4f12ea5e8bbf770ca966cda"
+    },
+    {
+     "url": "https://www.frontenacproperty.com/2027-student-rentals",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://www.frontenacproperty.com/2027-student-rentals",
+     "file": "www-frontenacproperty-com-2027-student-rentals.html",
+     "bytes": 364221,
+     "sha256": "bda773abf81a49ce7bddc9fb1d953bf53ed1a9fa35744fe05053e0593315ea74"
+    },
+    {
+     "url": "https://www.frontenacproperty.com/condo-apartment-rentals",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://www.frontenacproperty.com/condo-apartment-rentals",
+     "file": "www-frontenacproperty-com-condo-apartment-rentals.html",
+     "bytes": 445960,
+     "sha256": "0f4de20f3103909a1322ec619afb3037996c9a2a3e348692f85f168bfdc409f3"
+    }
+   ],
+   "ok": 5,
+   "failed": 0
+  },
+  "williamsville": {
+   "source": "williamsville",
+   "pages": [
+    {
+     "url": "https://www.williamsvilleproperties.com/properties",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://www.williamsvilleproperties.com/properties",
+     "file": "www-williamsvilleproperties-com-properties.html",
+     "bytes": 77980,
+     "sha256": "01a7f129ed6a42951a63c72feac996c48f4e4911c35048cae19da0c8940a6609"
+    }
+   ],
+   "ok": 1,
+   "failed": 0
+  },
+  "foundry_mack": {
+   "source": "foundry_mack",
+   "pages": [
+    {
+     "url": "https://www.foundrymack.ca/kingston/foundry-mack/student/",
+     "ok": false,
+     "status": 403,
+     "final_url": "https://www.foundrymack.ca/kingston/foundry-mack/student/",
+     "file": "www-foundrymack-ca-kingston-foundry-mack-student.html",
+     "bytes": 45214,
+     "sha256": "81b714154bbf6cace857dcfbcac0e18187dedd91baf7590965b193e0ffbd378c"
+    }
+   ],
+   "ok": 0,
+   "failed": 1,
+   "pass": 2
+  },
+  "kshc": {
+   "source": "kshc",
+   "pages": [
+    {
+     "url": "https://www.studenthousingkingston.ca/pricing/",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://www.studenthousingkingston.ca/pricing/",
+     "file": "www-studenthousingkingston-ca-pricing.html",
+     "bytes": 72982,
+     "sha256": "2bd9a11477d6e449392b7881487955d9bc69efeb068162995a3322a5502fdcb2"
+    }
+   ],
+   "ok": 1,
+   "failed": 0
+  },
+  "mackinnondev": {
+   "source": "mackinnondev",
+   "pages": [
+    {
+     "url": "https://mackinnondev.ca/",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/",
+     "file": "mackinnondev-ca.html",
+     "bytes": 218875,
+     "sha256": "052d1ed6fd3ee476c80c71252992d3c5cd7333801c97baa308b26a4de2e7089f"
+    },
+    {
+     "url": "https://mackinnondev.ca/available.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/available.html",
+     "file": "mackinnondev-ca-available-html.html",
+     "bytes": 163212,
+     "sha256": "f0aa8e33ce68d474f80315d16457e5eba2fabf484712cacd21ed1c72654a8917"
+    },
+    {
+     "url": "https://mackinnondev.ca/parking.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/parking.html",
+     "file": "mackinnondev-ca-parking-html.html",
+     "bytes": 92865,
+     "sha256": "7f2e34784c2f260e39d6d90a9f8db3ef48ec7639d7e3bb386e70186a2d4035f1"
+    },
+    {
+     "url": "https://mackinnondev.ca/about.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/about.html",
+     "file": "mackinnondev-ca-about-html.html",
+     "bytes": 119351,
+     "sha256": "cad6f4bc039e12f03b68c8490c60fd039af7eb3a500083ba69a50d0fdff5e15d"
+    },
+    {
+     "url": "https://mackinnondev.ca/faq.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/faq.html",
+     "file": "mackinnondev-ca-faq-html.html",
+     "bytes": 76771,
+     "sha256": "b2425d3a26568a1e0ab75401cab6724795ca249e4d64781fb6593a9ee23c84cb"
+    },
+    {
+     "url": "https://mackinnondev.ca/maintenance.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/maintenance.html",
+     "file": "mackinnondev-ca-maintenance-html.html",
+     "bytes": 65440,
+     "sha256": "461eb36dd3291fced347f4ced93d2fd7ab49be4fc86296749146eebb50bce59c"
+    },
+    {
+     "url": "https://mackinnondev.ca/contact.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/contact.html",
+     "file": "mackinnondev-ca-contact-html.html",
+     "bytes": 64418,
+     "sha256": "22b2ba882fa34050846a8378485190d5d8fbe9183860194f2532a8db9bf154fe"
+    },
+    {
+     "url": "https://mackinnondev.ca/2-149-collingwood-street.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/2-149-collingwood-street.html",
+     "file": "mackinnondev-ca-2-149-collingwood-street-html.html",
+     "bytes": 97578,
+     "sha256": "4906e26e15bb74dbbccfd2bcd85a109d6ab037ba0581c220a29d8c3e04133d3b"
+    },
+    {
+     "url": "https://mackinnondev.ca/396-johnson-street.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/396-johnson-street.html",
+     "file": "mackinnondev-ca-396-johnson-street-html.html",
+     "bytes": 94027,
+     "sha256": "0b96c13149f34ead54d90ee9ae19649899d91f89aab84296b0b9ca64e7989e31"
+    },
+    {
+     "url": "https://mackinnondev.ca/204-union-street-west.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/204-union-street-west.html",
+     "file": "mackinnondev-ca-204-union-street-west-html.html",
+     "bytes": 94591,
+     "sha256": "ecf271102c3def84831b8996d007e750f40b065d77a2900e0e8de027ea7bb687"
+    },
+    {
+     "url": "https://mackinnondev.ca/3-230-brock-street.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/3-230-brock-street.html",
+     "file": "mackinnondev-ca-3-230-brock-street-html.html",
+     "bytes": 91747,
+     "sha256": "7eee9cd2dd687e944ff4cec31ec053d53eeb9664cb68731f35ab4f46f6954b43"
+    },
+    {
+     "url": "https://mackinnondev.ca/398-johnson-street.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/398-johnson-street.html",
+     "file": "mackinnondev-ca-398-johnson-street-html.html",
+     "bytes": 93821,
+     "sha256": "66221cd649b11abe1ce7b505ba182493b377b1106a1f29c0d17775f49f4ca2be"
+    },
+    {
+     "url": "https://mackinnondev.ca/2-228-brock-street.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/2-228-brock-street.html",
+     "file": "mackinnondev-ca-2-228-brock-street-html.html",
+     "bytes": 93211,
+     "sha256": "a0a0047f190cc6157c8278ab0c66cff85b4effb60d8a0b6743d3c53957f25697"
+    },
+    {
+     "url": "https://mackinnondev.ca/202-union-street-west.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/202-union-street-west.html",
+     "file": "mackinnondev-ca-202-union-street-west-html.html",
+     "bytes": 94813,
+     "sha256": "c195e9d6752edd84406f891b152228103b1f8622494cfaef26ac6dd743058854"
+    },
+    {
+     "url": "https://mackinnondev.ca/2-200-union-street-west.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/2-200-union-street-west.html",
+     "file": "mackinnondev-ca-2-200-union-street-west-html.html",
+     "bytes": 94067,
+     "sha256": "1afa47f8539e569b4888fe1933c34437697fc0e16a1cccbbdd5bf1e5fa530016"
+    },
+    {
+     "url": "https://mackinnondev.ca/243-university-avenue.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/243-university-avenue.html",
+     "file": "mackinnondev-ca-243-university-avenue-html.html",
+     "bytes": 93478,
+     "sha256": "090bae2be12e576fce9ffcd5737750101e3b4c678ba2b29a81965bb933f49f1c"
+    },
+    {
+     "url": "https://mackinnondev.ca/132-colborne-street.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/132-colborne-street.html",
+     "file": "mackinnondev-ca-132-colborne-street-html.html",
+     "bytes": 94062,
+     "sha256": "94befd79dfa0f463d455da8888a3a90b23bcc2b3344c5ce81b1bf7f878ab0e1d"
+    },
+    {
+     "url": "https://mackinnondev.ca/188-union-street-west.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/188-union-street-west.html",
+     "file": "mackinnondev-ca-188-union-street-west-html.html",
+     "bytes": 93438,
+     "sha256": "f978df8dd7a85f4b302d30ad84effbfc5396f48d25cbee0d587a50935f715c27"
+    },
+    {
+     "url": "https://mackinnondev.ca/1-149-collingwood-street.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/1-149-collingwood-street.html",
+     "file": "mackinnondev-ca-1-149-collingwood-street-html.html",
+     "bytes": 95434,
+     "sha256": "441aa9203afcb018b239a8484a7882ff51408319c09c5d2c71bcfb81c3e322c6"
+    },
+    {
+     "url": "https://mackinnondev.ca/302-122-sydenham-street.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/302-122-sydenham-street.html",
+     "file": "mackinnondev-ca-302-122-sydenham-street-html.html",
+     "bytes": 93013,
+     "sha256": "af74178e70eba4016a0dedce01f62da71504d22ecbdd73f90f4f6347d2407dfe"
+    },
+    {
+     "url": "https://mackinnondev.ca/112-nelson-street.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/112-nelson-street.html",
+     "file": "mackinnondev-ca-112-nelson-street-html.html",
+     "bytes": 92967,
+     "sha256": "577151b8407e8dbd88da75d6a1d9ee9d1b85174c1231fbd80b5626994bf5718a"
+    },
+    {
+     "url": "https://mackinnondev.ca/251-university-avenue.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/251-university-avenue.html",
+     "file": "mackinnondev-ca-251-university-avenue-html.html",
+     "bytes": 95696,
+     "sha256": "71f218bfca169e3585e4a05f86e4fdbf091cdb25a0f7ffb999b1b18f6584a186"
+    },
+    {
+     "url": "https://mackinnondev.ca/198-union-street-west.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/198-union-street-west.html",
+     "file": "mackinnondev-ca-198-union-street-west-html.html",
+     "bytes": 93256,
+     "sha256": "99cb956c98a54a4eaffd4295fe17a2ca7f24cb38875f688121bc53b4eb11d3bc"
+    },
+    {
+     "url": "https://mackinnondev.ca/402-122-sydenham-street.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/402-122-sydenham-street.html",
+     "file": "mackinnondev-ca-402-122-sydenham-street-html.html",
+     "bytes": 92007,
+     "sha256": "eb030961705d6ac801dfe3592dfac262fc046ea7c60c050af23a757c19f3b9e7"
+    },
+    {
+     "url": "https://mackinnondev.ca/410-johnson-street.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/410-johnson-street.html",
+     "file": "mackinnondev-ca-410-johnson-street-html.html",
+     "bytes": 93523,
+     "sha256": "6e287e457ec5f1152fff792135b8a8d607baba10786fb46d5bc4674c2adef0bb"
+    },
+    {
+     "url": "https://mackinnondev.ca/2-400-johnson-street.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/2-400-johnson-street.html",
+     "file": "mackinnondev-ca-2-400-johnson-street-html.html",
+     "bytes": 90804,
+     "sha256": "5a1c7052deb8c3d436f4a10efd55620df413946f3cd1b8a7163da369431bf9dd"
+    },
+    {
+     "url": "https://mackinnondev.ca/1-200-union-street-west.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/1-200-union-street-west.html",
+     "file": "mackinnondev-ca-1-200-union-street-west-html.html",
+     "bytes": 91098,
+     "sha256": "27fb88a5c0637bce80b366cf7057e718a6307e99c437a657cf179d227e4252ca"
+    },
+    {
+     "url": "https://mackinnondev.ca/1-230-brock-street.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/1-230-brock-street.html",
+     "file": "mackinnondev-ca-1-230-brock-street-html.html",
+     "bytes": 90889,
+     "sha256": "f78ad1798e22205993b35ab295af355a62bfc9e82ceb77bffdb2e3f9bf3361c1"
+    },
+    {
+     "url": "https://mackinnondev.ca/101-122_sydenham_street.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/101-122_sydenham_street.html",
+     "file": "mackinnondev-ca-101-122-sydenham-street-html.html",
+     "bytes": 93375,
+     "sha256": "42fd2acc96f318a38f3168fc5754ae50421fc07c02d0b054c9218811f99cca3f"
+    },
+    {
+     "url": "https://mackinnondev.ca/2-196-union-street-west.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/2-196-union-street-west.html",
+     "file": "mackinnondev-ca-2-196-union-street-west-html.html",
+     "bytes": 91896,
+     "sha256": "b3d26a600a69971611eb8ec04b392729228cde424cdcf5bf2cb8685fafd1eee0"
+    },
+    {
+     "url": "https://mackinnondev.ca/1-188-5-union-street-west.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/1-188-5-union-street-west.html",
+     "file": "mackinnondev-ca-1-188-5-union-street-west-html.html",
+     "bytes": 93935,
+     "sha256": "0a71a233ad274f050973f21204b9c874f403b29e809db00d52cd9bff0ccd2dea"
+    },
+    {
+     "url": "https://mackinnondev.ca/1-400-johnson-street.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/1-400-johnson-street.html",
+     "file": "mackinnondev-ca-1-400-johnson-street-html.html",
+     "bytes": 94193,
+     "sha256": "6ef9974f8a3e9c10f0327f01f9156b80dcaf1f128f6bf9ec99916c55b11e418f"
+    },
+    {
+     "url": "https://mackinnondev.ca/136-colborne-street.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/136-colborne-street.html",
+     "file": "mackinnondev-ca-136-colborne-street-html.html",
+     "bytes": 92114,
+     "sha256": "be545279ffdee366b873b07c70821f0d85a5e1a8c8170a7ada80495a30f33938"
+    },
+    {
+     "url": "https://mackinnondev.ca/privacy.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/privacy.html",
+     "file": "mackinnondev-ca-privacy-html.html",
+     "bytes": 69593,
+     "sha256": "6178071f33591727139b4fd7d328c1b43b73f85abd12cc2ee175ed14302d65d2"
+    },
+    {
+     "url": "https://mackinnondev.ca/parking-union-albert.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/parking-union-albert.html",
+     "file": "mackinnondev-ca-parking-union-albert-html.html",
+     "bytes": 89828,
+     "sha256": "552837990169108d599012e410b60b7c7be9a63fd800399458bc6192f494bd3c"
+    },
+    {
+     "url": "https://mackinnondev.ca/parking-johnson-university.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/parking-johnson-university.html",
+     "file": "mackinnondev-ca-parking-johnson-university-html.html",
+     "bytes": 89685,
+     "sha256": "d9266db63323452091e33e3ee320b7c1fa523877db5038bda1d28142e491e955"
+    },
+    {
+     "url": "https://mackinnondev.ca/parking-colborne-division.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/parking-colborne-division.html",
+     "file": "mackinnondev-ca-parking-colborne-division-html.html",
+     "bytes": 87542,
+     "sha256": "a0c97ec92814ef3592a3135d9a64a7ba78f64b22d7644c3c77ffd67ea9107bde"
+    },
+    {
+     "url": "https://mackinnondev.ca/parking-brock-sydenham.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://mackinnondev.ca/parking-brock-sydenham.html",
+     "file": "mackinnondev-ca-parking-brock-sydenham-html.html",
+     "bytes": 87566,
+     "sha256": "7963556bcb922d45b5e75a44e58c5693b54158c384b58649f8255d2b99cb09e3"
+    }
+   ],
+   "ok": 38,
+   "failed": 0
+  },
+  "sage": {
+   "source": "sage",
+   "pages": [
+    {
+     "url": "https://condos.ca/pricehistory?offer=Rent&addressId=2739680&suiteNumber=&bedTypeNum=-1",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://condos.ca/pricehistory?offer=Rent&addressId=2739680&suiteNumber=&bedTypeNum=-1",
+     "file": "condos-ca-pricehistory-offer-Rent-addressId-2739680-suiteNumber-bedTypeNum-1.html",
+     "bytes": 414251,
+     "sha256": "60e411417eb7aeb491f2f3f94cae01f7fbba52ed545e6ec8f9f5500a52ea3ba3"
+    },
+    {
+     "url": "https://condos.ca/addresses/652-princess-street-kingston?offer=Rent",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://condos.ca/addresses/652-princess-street-kingston?offer=Rent",
+     "file": "condos-ca-addresses-652-princess-street-kingston-offer-Rent.html",
+     "bytes": 219253,
+     "sha256": "b23a2fd10f6f9455d412b50d1eea7de63a5539e95cfbf5534bdbffd1a74840f6"
+    }
+   ],
+   "ok": 2,
+   "failed": 0
+  },
+  "crown": {
+   "source": "crown",
+   "pages": [
+    {
+     "url": "https://condos.ca/pricehistory?offer=Rent&addressId=2851106&suiteNumber=&bedTypeNum=-1",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://condos.ca/pricehistory?offer=Rent&addressId=2851106&suiteNumber=&bedTypeNum=-1",
+     "file": "condos-ca-pricehistory-offer-Rent-addressId-2851106-suiteNumber-bedTypeNum-1.html",
+     "bytes": 414290,
+     "sha256": "a1a62df5113ac1084781c221b09e59ae4fd83f65fb971cf1cebf3ae0b12e5186"
+    },
+    {
+     "url": "https://condos.ca/addresses/223-princess-street-kingston?offer=Rent",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://condos.ca/addresses/223-princess-street-kingston?offer=Rent",
+     "file": "condos-ca-addresses-223-princess-street-kingston-offer-Rent.html",
+     "bytes": 207495,
+     "sha256": "8e27be7b21e88b2efa7a6cfbf50d9a1bae196fb3abb3d2011e7250d32e9ca0a4"
+    }
+   ],
+   "ok": 2,
+   "failed": 0
+  }
+ },
+ "parsed": {
+  "amberpeak": 25,
+  "axon": 72,
+  "casa": 10,
+  "crown": 14,
+  "frontenac_pm": 201,
+  "geo_central": 16,
+  "homestead": 35,
+  "kshc": 6,
+  "limestone": 36,
+  "mackinnondev": 39,
+  "panadew": 0,
+  "queens_als": 92,
+  "sage": 15,
+  "unity_place": 11,
+  "unity_point": 10,
+  "williamsville": 10
+ }
+}
