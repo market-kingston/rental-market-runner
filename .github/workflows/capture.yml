@@ -44,7 +44,7 @@ jobs:
         run: python parse.py out
 
       # Today's output replaces the previous day's: the "latest" branch always
-      # holds a single commit, so the repository keeps no history of past days.
+      # holds a single commit. The last 14 days are kept separately on "history" (below).
       - name: Publish today's output
         run: |
           cd out
@@ -57,6 +57,39 @@ jobs:
           # a partial test run (only some sources) goes to "test" so it never replaces the full daily output
           BRANCH=latest; [ -n "${{ github.event.inputs.only }}" ] && BRANCH=test
           git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git" "latest:${BRANCH}"
+
+      # Keep the last 14 days of full captures on the "history" branch, one folder per day
+      # (days/<date>/), so a late or missed engine run can always be caught up. Like "latest",
+      # the branch is a single commit; days older than 14 are dropped. Test runs are not kept.
+      - name: Keep 14 days of captures
+        if: ${{ !github.event.inputs.only }}
+        run: |
+          DAY=$(python -c "import json; print(json.load(open('out/status.json'))['date'])")
+          rm -rf hist && mkdir hist && cd hist
+          git init -q -b history
+          if git fetch -q --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git" history 2>/dev/null; then
+            git checkout -q FETCH_HEAD -- .
+          fi
+          rm -rf "days/${DAY}" && mkdir -p "days/${DAY}"
+          (cd ../out && tar --exclude=./.git -cf - .) | tar -xf - -C "days/${DAY}"
+          python - "$DAY" <<'EOF'
+          import datetime, os, shutil, sys
+          keep_from = datetime.date.fromisoformat(sys.argv[1]) - datetime.timedelta(days=13)
+          for d in os.listdir("days"):
+              try:
+                  old = datetime.date.fromisoformat(d) < keep_from
+              except ValueError:
+                  old = True
+              if old:
+                  shutil.rmtree(os.path.join("days", d))
+          EOF
+          git add -A
+          GIT_AUTHOR_DATE="2000-01-01T00:00:00Z" GIT_COMMITTER_DATE="2000-01-01T00:00:00Z" \
+            git -c user.name="github-actions[bot]" \
+                -c user.email="41898283+github-actions[bot]@users.noreply.github.com" \
+                commit -q -m "history"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git" "history:history"
+          ls days
 
       - name: Remove earlier runs
         if: always()
